@@ -22,7 +22,7 @@ jobs:
             cxx: clang++
             flags: "-stdlib=libc++ -stdlib++-isystem /usr/lib/llvm-22/include/c++/v1"
             artifact_name: main_app-clang22-libcxx
-          - toolchain: clang-22-libstdcxx
+          - toolchain: clang-22-libstdc
             cxx: clang++
             flags: "-stdlib=libstdc++"
             artifact_name: main_app-clang22-libstdcxx
