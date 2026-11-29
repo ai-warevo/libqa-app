@@ -10,7 +10,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        toolchain: [gcc-15, clang-22-libcxx, clang-22-libstdcxx]
+        toolchain: [gcc-15, clang-22-libcxx, clang-22-libstdc]
         include:
           - toolchain: gcc-15
             cxx: g++
