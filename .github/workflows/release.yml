@@ -2,7 +2,9 @@ name: Release (FetchContent + Artifact)
 
 on:
   push:
-    main
+    branches:
+      - main
+      - master
 
 jobs:
   build:
