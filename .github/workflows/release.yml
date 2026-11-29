@@ -2,7 +2,7 @@ name: Release (FetchContent + Artifact)
 
 on:
   push:
-    tags: ['v*']
+    main
 
 jobs:
   build:
