@@ -12,8 +12,8 @@ clang-libcxx-debug-build
 clang-libstdcxx-debug-build
 clang-libstdcxx-release-build
 clang-libcxx-release-build
-gcc-release-build
-gcc-debug-build
 msvc-release-build
 msvc-debug-build
+gcc-release-build
+gcc-debug-build
 gcm.cache
