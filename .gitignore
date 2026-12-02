@@ -3,11 +3,11 @@
 [Oo]bj
 [Bb]uild-cross
 [Bb]uild-gcc
-[Bb]uild-gcc15
+[Bb]uild-gcc-15
 [Bb]uild-clang
-[Bb]uild-clang22-libcxx
-[Bb]uild-clang22-libstdc
-[Bb]uild-clang22-libstdcxx
+[Bb]uild-clang-22-libcxx
+[Bb]uild-clang-22-libstdc
+[Bb]uild-clang-22-libstdcxx
 clang-libcxx-debug-build
 clang-libstdcxx-debug-build
 clang-libstdcxx-release-build

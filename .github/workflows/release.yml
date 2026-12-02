@@ -15,15 +15,15 @@ jobs:
           - toolchain: gcc-15
             cxx: g++
             flags: ""
-            artifact_name: main_app-gcc15
+            artifact_name: main_app-gcc-15
           - toolchain: clang-22-libcxx
             cxx: clang++
             flags: "-stdlib=libc++ -stdlib++-isystem /usr/lib/llvm-22/include/c++/v1"
-            artifact_name: main_app-clang22-libcxx
+            artifact_name: main_app-clang-22-libcxx
           - toolchain: clang-22-libstdc
             cxx: clang++
             flags: "-stdlib=libstdc++"
-            artifact_name: main_app-clang22-libstdcxx
+            artifact_name: main_app-clang-22-libstdcxx
     container: ghcr.io/ai-warevo/ci-cpp23:${{ matrix.toolchain }}
     steps:
       - uses: actions/checkout@v4
